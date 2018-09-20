@@ -1,5 +1,6 @@
 Make sure to check off the following list when releasing a new version:
 
+* Open `composer.json` and ensure that the `felixarntz/plugin-lib` dependency is set to its latest stable version. **It must not use `dev-master`.**
 * Run `composer update` and `npm update`, just to ensure none of the dependencies are out of date.
 * Add a changelog section for the new version in `readme.txt`. Follow the patterns of the existing changelog sections, using prefixes like "Added:", "Enhanced:", "Tweaked:" and "Fixed:" to describe every change accordingly. Sort the changelog entries in that way.
 * Change the `version` field in `composer.json` to the new version number.
